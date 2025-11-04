@@ -1,0 +1,7 @@
+[project]
+name = "agentbot"
+version = "0.1.0"
+description = "💡 An intelligent RAG-powered AI Agent using LangGraph, FastAPI, Streamlit, and real-time web search — capable of answering queries from both private knowledge bases and the live web."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []

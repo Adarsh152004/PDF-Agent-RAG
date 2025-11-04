@@ -1,0 +1,27 @@
+# Retrieval-Augmented Generation (RAG) LLM Model Information
+
+"""
+Retrieval-Augmented Generation (RAG) is a technique that combines large language models (LLMs) with external knowledge retrieval. 
+Instead of relying solely on the model's internal parameters, RAG retrieves relevant documents from a knowledge base (such as a vector database or search engine) and incorporates this information into the generation process.
+
+Key Features:
+- Combines retrieval and generation: Uses a retriever to fetch relevant context and a generator (LLM) to produce answers.
+- Improved factual accuracy: By grounding responses in external documents, RAG reduces hallucinations.
+- Flexible knowledge updates: The knowledge base can be updated without retraining the LLM.
+
+Typical Workflow:
+1. User submits a query.
+2. Retriever fetches top-k relevant documents from a knowledge base.
+3. The LLM receives both the query and retrieved documents as input.
+4. The LLM generates a response, leveraging the retrieved information.
+
+Popular Implementations:
+- Facebook AI's RAG model (HuggingFace Transformers: `facebook/rag-token-base`)
+- LangChain's RAG pipelines
+- Open-source frameworks integrating vector databases (e.g., FAISS, Pinecone) with LLMs
+
+Use Cases:
+- Question answering
+- Enterprise search
+- Chatbots with up-to-date knowledge
+"""
